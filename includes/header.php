@@ -21,11 +21,10 @@
                 <li><a href="/indo_rpl/pages/donations/list.php/">Donations</a></li>
                 <li><a href="/indo_rpl/pages/products/list.php/">Products</a></li>
                 <li><a href="/indo_rpl/pages/transactions/list.php/">Transactions</a></li>
+                <li><img src="/indo_rpl/assets/img/a5e075baada8b1518f9d7bf6453e6368.png" alt="User Icon"
+                        class="user-icon"></li>
             </ul>
         </nav>
-        <div class="cta-button">
-            <a href="#">Login</a>
-        </div>
     </header>
 
 </body>

@@ -104,19 +104,8 @@ body {
         flex-direction: column;
         gap: 12px;
     }
-
-    .cta-button {
-        width: 100%;
-    }
-
-    .cta-button a {
-        display: block;
-        text-align: center;
-    }
 }
 
-/* style for the form*/
-/* ===== Wrapper di tengah ===== */
 .form-wrapper {
     display: flex;
     justify-content: center;
@@ -125,7 +114,6 @@ body {
     padding: 30px 20px;
 }
 
-/* ===== Card merah ===== */
 .form-card {
     width: 100%;
     max-width: 420px;
@@ -149,7 +137,6 @@ body {
     color: rgba(255, 255, 255, 0.8);
 }
 
-/* ===== Input ===== */
 .input-group label {
     display: block;
     margin-top: 16px;
@@ -186,7 +173,6 @@ body {
     min-height: 80px;
 }
 
-/* ===== Button ===== */
 .btn-submit {
     background: rgba(255, 255, 255, 0.2);
     color: white;
@@ -215,7 +201,6 @@ body {
   transition: background-color 0.3s ease;
 }
 
-/* ===== Judul ===== */
 h2 {
     text-align: center;
     margin: 30px 0 20px;
@@ -224,7 +209,6 @@ h2 {
     font-weight: 700;
 }
 
-/* ===== Container tabel ===== */
 .table-container {
     max-width: 900px;
     margin: 0 auto 40px;
@@ -232,7 +216,6 @@ h2 {
     overflow-x: auto;
 }
 
-/* ===== Tabel ===== */
 .styled-table {
     width: 100%;
     border-collapse: collapse;
@@ -242,7 +225,6 @@ h2 {
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
 }
 
-/* Header */
 .styled-table thead {
     background-color: #D61627;
     color: #fff;
@@ -256,7 +238,6 @@ h2 {
     letter-spacing: 0.3px;
 }
 
-/* Body */
 .styled-table td {
     padding: 13px 18px;
     font-size: 14px;
@@ -264,7 +245,6 @@ h2 {
     border-bottom: 1px solid #eee;
 }
 
-/* Baris selang-seling */
 .styled-table tbody tr:nth-child(even) {
     background-color: #f9f9f9;
 }
@@ -273,15 +253,12 @@ h2 {
     background-color: #fff0f0;
 }
 
-/* Kolom No rata tengah */
 .styled-table td:first-child,
 .styled-table th:first-child {
     text-align: center;
     width: 60px;
 }
 
-
-/* Responsive */
 @media (max-width: 600px) {
     .styled-table th,
     .styled-table td {
@@ -346,7 +323,6 @@ h2 {
     white-space: nowrap;
 }
 
-/* ===== Nota Transaksi ===== */
 .nota-wrapper {
     display: flex;
     justify-content: center;
@@ -418,4 +394,116 @@ h2 {
 .nota-actions {
     margin-top: 20px;
     text-align: center;
+}
+
+.dashboard-wrapper {
+    max-width: 1100px;
+    margin: 30px auto 50px;
+    padding: 0 20px;
+}
+
+.dashboard-wrapper h2 {
+    text-align: left;
+    margin: 0 0 4px;
+    font-size: 28px;
+    color: #1a1a2e;
+}
+
+.dashboard-subtitle {
+    margin: 0 0 24px;
+    color: #888;
+    font-size: 14px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.dash-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 22px 20px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    border-top: 3px solid #ddd;
+}
+
+.card-kasir {
+    border-top-color: #3b82f6;
+}
+
+.card-produk {
+    border-top-color: #22c55e;
+}
+
+.card-donasi {
+    border-top-color: #f59e0b;
+}
+
+.card-transaksi {
+    border-top-color: #8b5cf6;
+}
+
+.dash-card-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #666;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.dash-card-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 6px;
+}
+
+.dash-card-desc {
+    font-size: 13px;
+    color: #999;
+}
+
+.dash-revenue {
+    background: linear-gradient(135deg, #D61627, #de3dbb);
+    border-radius: 14px;
+    padding: 24px 28px;
+    color: #fff;
+    max-width: 360px;
+    box-shadow: 0 8px 24px rgba(37, 99, 235, 0.3);
+}
+
+.dash-revenue-label {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 8px;
+}
+
+.dash-revenue-value {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.nav-menu ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 28px;
+}
+
+.user-icon {
+    height: 80px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+    display: block;
+    object-fit: contain;
 }
